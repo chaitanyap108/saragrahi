@@ -109,6 +109,7 @@ export default function Nav() {
                       Bhima-Karma
                     </div>
                     <Link href="/services#palmistry" className="block px-5 py-2.5 text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground hover:bg-surface transition-colors duration-200 font-medium" onClick={() => setServicesOpen(false)}>Palmistry</Link>
+                <Link href="/services#mediation" className="text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground transition-colors duration-200 font-medium" onClick={() => setServicesOpen(false)}>Mediation and Life Consulting</Link>
                     <Link href="/services#trauma" className="block px-5 py-2.5 text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground hover:bg-surface transition-colors duration-200 font-medium" onClick={() => setServicesOpen(false)}>Trauma Therapy</Link>
                     <a href="https://mridanga.com" target="_blank" rel="noopener noreferrer" className="block px-5 py-2.5 text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground hover:bg-surface transition-colors duration-200 font-medium" onClick={() => setServicesOpen(false)}>Traditional Mṛdaṅga Learning</a>
                     <Link href="/sangas" className="block px-5 py-2.5 text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground hover:bg-surface transition-colors duration-200 font-medium" onClick={() => setServicesOpen(false)}>Sat Saṅgas & Events</Link>
@@ -121,7 +122,6 @@ export default function Nav() {
                       Chaitanya Lila
                     </div>
                     <Link href="/services#psychotherapy" className="block px-5 py-2.5 text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground hover:bg-surface transition-colors duration-200 font-medium" onClick={() => setServicesOpen(false)}>Integrative Psychotherapy</Link>
-                <Link href="/services#mediation" className="text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground transition-colors duration-200 font-medium">Mediation and Life Consulting</Link>
                     <Link href="/services#vedic-astrology" className="block px-5 py-2.5 text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground hover:bg-surface transition-colors duration-200 font-medium" onClick={() => setServicesOpen(false)}>Vedic Astrology Consultation</Link>
                     <Link href="/services#past-life-regressions" className="block px-5 py-2.5 text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground hover:bg-surface transition-colors duration-200 font-medium" onClick={() => setServicesOpen(false)}>Past Life Regressions</Link>
                     <Link href="/sangas" className="block px-5 py-2.5 text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground hover:bg-surface transition-colors duration-200 font-medium" onClick={() => setServicesOpen(false)}>Sat Saṅgas & Events</Link>
@@ -269,13 +269,13 @@ export default function Nav() {
             <div className="ml-4 flex flex-col gap-3 border-l border-accent-light/50 pl-4 -mt-2">
               <div className="text-xs tracking-[0.18em] uppercase text-foreground font-semibold">Bhima-Karma</div>
               <Link href="/services#palmistry" onClick={closeMobile} className="text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground transition-colors duration-200 font-medium">Palmistry</Link>
+                <Link href="/services#mediation" className="text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground transition-colors duration-200 font-medium" onClick={() => setServicesOpen(false)}>Mediation and Life Consulting</Link>
               <Link href="/services#trauma" onClick={closeMobile} className="text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground transition-colors duration-200 font-medium">Trauma Therapy</Link>
               <a href="https://mridanga.com" target="_blank" rel="noopener noreferrer" onClick={closeMobile} className="text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground transition-colors duration-200 font-medium">Traditional Mṛdaṅga Learning</a>
               <Link href="/sangas" onClick={closeMobile} className="text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground transition-colors duration-200 font-medium">Sat Saṅgas & Events</Link>
 
               <div className="text-xs tracking-[0.18em] uppercase text-foreground font-semibold mt-2">Chaitanya Lila</div>
               <Link href="/services#psychotherapy" onClick={closeMobile} className="text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground transition-colors duration-200 font-medium">Integrative Psychotherapy</Link>
-                <Link href="/services#mediation" className="text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground transition-colors duration-200 font-medium">Mediation and Life Consulting</Link>
               <Link href="/services#vedic-astrology" onClick={closeMobile} className="text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground transition-colors duration-200 font-medium">Vedic Astrology Consultation</Link>
               <Link href="/services#past-life-regressions" onClick={closeMobile} className="text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground transition-colors duration-200 font-medium">Past Life Regressions</Link>
               <Link href="/sangas" onClick={closeMobile} className="text-xs tracking-[0.18em] uppercase text-muted hover:text-foreground transition-colors duration-200 font-medium">Sat Saṅgas & Events</Link>
