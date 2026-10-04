@@ -264,6 +264,62 @@ export default function ServicesPage(props: ServicesPageProps) {
       <BrushStrokeDivider tone="ink" size="md" mirrored surface="card" />
 
       {/* ══════════════════════════════════════════════════════════════════
+          BLOCK 2b — Mediation and Life Consulting
+      ══════════════════════════════════════════════════════════════════ */}
+      <section id="mediation" className="pt-2 md:pt-3 pb-20 px-6 lg:px-10 bg-card scroll-mt-20">
+        <div className="max-w-4xl mx-auto">
+          <div className="mb-10">
+            <p className="text-xs tracking-[0.45em] uppercase text-accent mb-3 font-medium">
+              Bhima-Karma
+            </p>
+            <h2 className="text-3xl md:text-4xl font-light text-foreground tracking-wide mb-2">
+              Mediation and Life Consulting
+            </h2>
+            <p className="text-base tracking-[0.2em] uppercase text-muted mb-6 font-medium">
+              Guidance for clarity and resolution
+            </p>
+            <div className="divider-brush mb-8" />
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-muted font-light leading-relaxed text-base mb-8">
+              <div className="space-y-4">
+                <p>
+                  Placeholder blurb for Mediation and Life Consulting. This section
+                  introduces the practice and how sessions can support conflict
+                  resolution, decision-making, and personal direction.
+                </p>
+              </div>
+              <div className="space-y-4">
+                <p>
+                  Additional placeholder copy describing the approach, who it is for,
+                  and what clients can expect from a consultation.
+                </p>
+              </div>
+            </div>
+
+            <TagStrip tags={["Mediation", "Life Consulting", "Guidance"]} />
+          </div>
+
+          <div id="mediation-booking" className="bg-background p-8 shadow-manuscript scroll-mt-20">
+            <p className="text-xs tracking-[0.35em] uppercase text-accent mb-2 font-medium">
+              Book a Session
+            </p>
+            <h3 className="text-2xl font-light text-foreground mb-2">
+              Schedule Mediation or Life Consulting
+            </h3>
+            <p className="text-base text-muted font-light leading-relaxed max-w-lg mb-8">
+              Placeholder booking description. Select a time that works for you.
+            </p>
+            <CompactAcuityEmbed
+              clipped={true}
+              src=""
+            />
+          </div>
+        </div>
+      </section>
+
+      <BrushStrokeDivider tone="accent" size="md" surface="card" />
+
+      {/* ══════════════════════════════════════════════════════════════════
           BLOCK 3 — Mridanga
       ══════════════════════════════════════════════════════════════════ */}
       <section id="mridanga" className="pt-2 md:pt-3 pb-16 px-6 lg:px-10 bg-background scroll-mt-20">
