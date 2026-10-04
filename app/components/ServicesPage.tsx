@@ -85,6 +85,7 @@ export default function ServicesPage(props: ServicesPageProps) {
   const caitanya = page.caitanya;
   const sangasCta = page.sangasCta;
   const corporateEvents = page.corporateEvents;
+  const bhimaKarma = (page as any).bhimaKarma;
 
   // Corporate inquiry form state
   const [corpName, setCorpName] = useState("");
@@ -273,27 +274,18 @@ export default function ServicesPage(props: ServicesPageProps) {
               Bhima-Karma
             </p>
             <h2 className="text-3xl md:text-4xl font-light text-foreground tracking-wide mb-2">
-              Mediation and Life Consulting
+              {bhimaKarma?.mediation?.title || "Mediation and Life Consulting"}
             </h2>
             <p className="text-base tracking-[0.2em] uppercase text-muted mb-6 font-medium">
               Guidance for clarity and resolution
             </p>
             <div className="divider-brush mb-8" />
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-muted font-light leading-relaxed text-base mb-8">
-              <div className="space-y-4">
-                <p>
-                  Placeholder blurb for Mediation and Life Consulting. This section
-                  introduces the practice and how sessions can support conflict
-                  resolution, decision-making, and personal direction.
-                </p>
-              </div>
-              <div className="space-y-4">
-                <p>
-                  Additional placeholder copy describing the approach, who it is for,
-                  and what clients can expect from a consultation.
-                </p>
-              </div>
+            <div className="text-muted font-light leading-relaxed text-base mb-8 max-w-2xl">
+              <p>
+                {bhimaKarma?.mediation?.blurb ||
+                  "Placeholder blurb for Mediation and Life Consulting. This section introduces the practice and how sessions can support conflict resolution, decision-making, and personal direction."}
+              </p>
             </div>
 
             <TagStrip tags={["Mediation", "Life Consulting", "Guidance"]} />
@@ -311,7 +303,7 @@ export default function ServicesPage(props: ServicesPageProps) {
             </p>
             <CompactAcuityEmbed
               clipped={true}
-              src=""
+              src={bhimaKarma?.mediation?.acuityPlaceholder || ""}
             />
           </div>
         </div>
