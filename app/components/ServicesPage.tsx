@@ -23,7 +23,7 @@ function CompactAcuityEmbed({
     return (
       <div className="w-full relative h-[280px] max-h-[280px] overflow-y-auto overflow-x-hidden bg-card shadow-manuscript overscroll-contain">
           <iframe
-            src={src}
+            src={src || undefined}
             className="w-full block -mt-[140px]"
             height={500}
             frameBorder="0"
@@ -40,7 +40,7 @@ function CompactAcuityEmbed({
   return (
     <div className="w-full max-h-[500px] h-[500px] overflow-y-auto bg-card shadow-manuscript">
       <iframe
-        src={src}
+        src={src || undefined}
         className="w-full"
         height="800"
         frameBorder="0"
